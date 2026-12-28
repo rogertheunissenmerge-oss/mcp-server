@@ -1,5 +1,7 @@
 # @sommelierx/mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rogertheunissenmerge-oss-mcp-server-ed973927/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rogertheunissenmerge-oss-mcp-server-ed973927)
+
 Wine pairing intelligence for AI assistants. Connect Claude, Cursor, Windsurf, or any MCP-compatible client to a sommelier-grade pairing algorithm that matches wines to your ingredients, dishes, and recipes.
 
 ## Quick Start
